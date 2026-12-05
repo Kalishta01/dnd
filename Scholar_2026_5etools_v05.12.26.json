@@ -1,0 +1,990 @@
+{
+  "_meta": {
+    "sources": [
+      {
+        "json": "Scholar2026",
+        "abbreviation": "SCH'26",
+        "full": "Scholar D&D 5.5 (2026)",
+        "authors": [
+          "Homebrew"
+        ],
+        "version": "1.0"
+      }
+    ],
+    "optionalFeatureTypes": {
+      "SCH:T": "Tactic"
+    },
+    "edition": "one"
+  },
+  "subclass": [
+    {
+      "name": "Scholar",
+      "shortName": "Scholar",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassFeatures": [
+        "Scholar|Wizard|XPHB|Scholar|Scholar2026|3|Scholar2026",
+        "Adloquium|Wizard|XPHB|Scholar|Scholar2026|6|Scholar2026",
+        "Emergency Tactics|Wizard|XPHB|Scholar|Scholar2026|10|Scholar2026",
+        "Improved Deployment Tactics|Wizard|XPHB|Scholar|Scholar2026|14|Scholar2026"
+      ],
+      "additionalSpells": [
+        {
+          "name": "Scholar Spells",
+          "ability": "int",
+          "prepared": {
+            "3": [
+              "cure wounds|XPHB",
+              "healing word|XPHB"
+            ]
+          },
+          "expanded": {
+            "3": [
+              "cure wounds|XPHB",
+              "healing word|XPHB",
+              "aid|XPHB",
+              "lesser restoration|XPHB"
+            ],
+            "5": [
+              "mass healing word|XPHB",
+              "revivify|XPHB"
+            ],
+            "7": [
+              "aura of life|XPHB",
+              "death ward|XPHB"
+            ],
+            "9": [
+              "mass cure wounds|XPHB",
+              "greater restoration|XPHB"
+            ],
+            "11": [
+              "heal|XPHB",
+              "heroes' feast|XPHB"
+            ],
+            "13": [
+              "regenerate|XPHB"
+            ],
+            "17": [
+              "power word heal|XPHB"
+            ]
+          }
+        },
+        {
+          "name": "Fey Union",
+          "ability": "int",
+          "prepared": {
+            "3": [
+              "find familiar|XPHB"
+            ]
+          },
+          "innate": {
+            "3": {
+              "daily": {
+                "1": [
+                  "find familiar|XPHB"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "fluff": {
+        "entries": [
+          "Scholars are brilliant tacticians who have mastered the arcane arts of battlefield command, wielding their grimoires with unmatched strategic foresight. Through complex magical geometries and the restorative light of their faerie companions, they shield their allies from harm, anticipating enemy strikes before they even fall.",
+          "Born from the ancient maritime city-state of Nym, Scholars were trained to lead the Royal Marines, turning the tide against vast invading armies through sheer tactical genius. Though their origins lie in the devastating War of the Magi, their path extends far beyond a fallen nation.",
+          "Among their ranks stands {@b Surito Carito}, a proud Royal Marine of Nym. Once driven to despair by the magical sickness that twisted his people into tonberries, he has since dedicated his eternal life to curing the grudge that plagues his kin and guiding new generations of Scholars to reclaim the lost arts of his fallen city."
+        ]
+      },
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/HxNJvs1N/scholar.png"
+    }
+  ],
+  "subclassFeature": [
+    {
+      "name": "Scholar",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 3,
+      "entries": [
+        "Scholars are brilliant tacticians who have mastered the arcane arts of battlefield command, wielding their grimoires with unmatched strategic foresight. Through complex magical geometries and the restorative light of their faerie companions, they shield their allies from harm, anticipating enemy strikes before they even fall.",
+        "Born from the ancient maritime city-state of Nym, Scholars were trained to lead the Royal Marines, turning the tide against vast invading armies through sheer tactical genius. Though their origins lie in the devastating War of the Magi, their path extends far beyond a fallen nation.",
+        "Among their ranks stands {@b Surito Carito}, a proud Royal Marine of Nym. Once driven to despair by the magical sickness that twisted his people into tonberries, he has since dedicated his eternal life to curing the grudge that plagues his kin and guiding new generations of Scholars to reclaim the lost arts of his fallen city.",
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Deployment Tactics|Wizard|XPHB|Scholar|Scholar2026|3|Scholar2026"
+        },
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Excogitation|Wizard|XPHB|Scholar|Scholar2026|3|Scholar2026"
+        },
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Fey Union|Wizard|XPHB|Scholar|Scholar2026|3|Scholar2026"
+        },
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Tactics Options|Wizard|XPHB|Scholar|Scholar2026|3|Scholar2026"
+        }
+      ],
+      "foundryImg": "https://i.postimg.cc/HxNJvs1N/scholar.png"
+    },
+    {
+      "name": "Deployment Tactics",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 3,
+      "entries": [
+        "Your mastery of aetheric manipulation allows you to develop specialized magical tactics that reinforce your spells. You learn tactics that are fueled by special dice called Aetherflow Dice.",
+        "{@b {@i Tactics.}} You learn three tactics of your choice from the “Tactics Options” section later in this subclass’s description. You can expend only one Aetherflow Die per turn, and you can’t apply more than one tactic to the same spell.",
+        "You learn two additional tactics of your choice when you reach Wizard levels 6, 10, and 14. Whenever you gain a Wizard level, you can replace one tactic you know with another tactic of your choice.",
+        "{@b {@i Aetherflow Dice.}} You have three Aetherflow Dice, which are d6s. An Aetherflow Die is expended when you use it. You regain all expended Aetherflow Dice when you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}.",
+        "You gain another Aetherflow Die at Wizard levels 6 (four dice total) and 14 (five dice total).",
+        "{@b {@i Saving Throws.}} If a tactic requires a {@variantrule Saving Throw|XPHB|saving throw}, the DC equals your Wizard spell save DC.",
+        {
+          "type": "options",
+          "count": 3,
+          "entries": [
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Aetherpact|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Art of War|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Baneful Impaction|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Biolysis|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Broil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Chain Stratagem|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Concitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Consolation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Energy Drain|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Expedient|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Blessing|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Illumination|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Lustrate|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Manifestation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Recitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Ruin|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Sacred Soil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphic Veil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphism|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Whispering Dawn|Scholar2026"
+            }
+          ]
+        }
+      ],
+      "header": 1,
+      "foundryImg": "https://i.postimg.cc/3x3gvN8m/deployment-tactics.png"
+    },
+    {
+      "name": "Excogitation",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 3,
+      "entries": [
+        "You add the {@spell cure wounds|XPHB} and {@spell healing word|XPHB} spells to your spellbook for free, and you always have them prepared.",
+        "In addition, whenever you gain a Wizard level and add spells to your spellbook through your Spellcasting feature, you can choose spells from the Scholar Expanded Spells table in addition to the Wizard spell list. You must otherwise obey all rules for selecting spells, including spell level restrictions. Any spell you choose from this table counts as a Wizard spell for you, and you can add spells from this table to your spellbook only when you gain a Wizard level.",
+        {
+          "type": "table",
+          "caption": "Scholar Expanded Spells",
+          "colLabels": [
+            "Spell Level",
+            "Spells"
+          ],
+          "colStyles": [
+            "col-2 text-center",
+            "col-10"
+          ],
+          "rows": [
+            [
+              "1",
+              "{@spell cure wounds|XPHB}, {@spell healing word|XPHB}"
+            ],
+            [
+              "2",
+              "{@spell aid|XPHB}, {@spell lesser restoration|XPHB}"
+            ],
+            [
+              "3",
+              "{@spell mass healing word|XPHB}, {@spell revivify|XPHB}"
+            ],
+            [
+              "4",
+              "{@spell aura of life|XPHB}, {@spell death ward|XPHB}"
+            ],
+            [
+              "5",
+              "{@spell mass cure wounds|XPHB}, {@spell greater restoration|XPHB}"
+            ],
+            [
+              "6",
+              "{@spell heal|XPHB}, {@spell heroes' feast|XPHB}"
+            ],
+            [
+              "7",
+              "{@spell regenerate|XPHB}"
+            ],
+            [
+              "9",
+              "{@spell power word heal|XPHB}"
+            ]
+          ]
+        },
+        "Spells selected from this list count as Wizard spells for you, and Intelligence is your spellcasting ability for them. You can add spells from the Scholar Expanded Spell List to your spellbook only when gaining Wizard levels through your Spellcasting feature."
+      ],
+      "header": 1,
+      "foundryImg": "https://i.postimg.cc/brQtGc4H/excogitation.png"
+    },
+    {
+      "name": "Fey Union",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 3,
+      "entries": [
+        "You have formed a mystical bond with a Fey spirit that accompanies you in battle, serving as your magical companion.",
+        "You always have the {@spell find familiar|XPHB} spell prepared. You can cast it once as a {@action Magic|XPHB|Magic action} without a spell slot or Material components, and you regain the ability to cast it in this way when you finish a {@variantrule Long Rest|XPHB}.",
+        "Whenever you cast {@spell find familiar|XPHB}, your familiar uses the {@creature Faerie|Scholar2026} stat block, and its creature type is Fey."
+      ],
+      "header": 1,
+      "foundryImg": "https://i.postimg.cc/KvDTxbPK/fey-union.png"
+    },
+    {
+      "name": "Tactics Options",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 3,
+      "entries": [
+        "The tactics are presented here in alphabetical order.",
+        "{@b {@i Aetherpact.}} As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die to magically swap your Faerie’s place with a willing creature you can see within 30 feet of it. Both creatures must be able to fit in their new spaces, and neither can be {@condition Incapacitated|XPHB}. Roll the Aetherflow Die. The creature that swapped places with your Faerie gains a bonus to {@variantrule Armor Class|XPHB|AC} equal to the number rolled until the start of your next turn.",
+        "{@b {@i Art of War.}} When you cast a level 1+ Wizard spell that forces two or more creatures to make a {@variantrule Saving Throw|XPHB|saving throw} against its damaging effects, you can expend one Aetherflow Die and roll it. Choose a number of those creatures up to the number rolled; each chosen creature automatically succeeds on its {@variantrule Saving Throw|XPHB|saving throw} against the spell.",
+        "{@b {@i Baneful Impaction.}} When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. Choose a number of creatures up to the number rolled within 10 feet of the damaged creature (which can include that creature). Each chosen creature must succeed on a Dexterity {@variantrule Saving Throw|XPHB|saving throw} or have its {@variantrule Speed|XPHB} halved until the start of your next turn.",
+        "{@b {@i Biolysis.}} When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. At the start of the target’s next turn, it takes {@variantrule Damage Types|XPHB|Poison damage} equal to the number rolled, and its {@variantrule Speed|XPHB} is reduced by 20 feet until the start of your next turn.",
+        "{@b {@i Broil.}} When you hit a creature with a Wizard spell attack, you can expend one Aetherflow Die and roll it, adding the number rolled to one damage roll against the target. For this attack, the spell ignores the target’s {@variantrule Resistance|XPHB} to that damage type.",
+        "{@b {@i Chain Stratagem.}} When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. The next {@variantrule Attack Roll|XPHB|attack roll} made by a creature other than you against the target before the start of your next turn has a bonus equal to the number rolled.",
+        "{@b {@i Concitation.}} When you cast a level 1+ Wizard spell that restores {@variantrule Hit Points|XPHB} to two or more creatures, you can expend one Aetherflow Die and roll it. Choose a number of those creatures up to the number rolled; each chosen creature gains a +2 bonus to {@variantrule Armor Class|XPHB|AC} until the start of your next turn.",
+        "{@b {@i Consolation.}} When you cast a Wizard spell that restores {@variantrule Hit Points|XPHB} to a creature, you can expend one Aetherflow Die and roll it. Choose one creature that regains {@variantrule Hit Points|XPHB} from the spell; it also gains {@variantrule Temporary Hit Points|XPHB} equal to the number rolled, which last for 1 minute.",
+        "{@b {@i Energy Drain.}} When you deal damage to a creature that isn’t a {@variantrule Creature Type|XPHB|Construct} or an {@variantrule Creature Type|XPHB|Undead} with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. You regain {@variantrule Hit Points|XPHB} equal to the number rolled plus your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier}.",
+        "{@b {@i Expedient.}} As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die, roll it, and choose a number of willing creatures up to your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier} (minimum of one) within 30 feet of yourself. Until the start of your next turn, each chosen creature’s {@variantrule Speed|XPHB} increases by 10 feet, it ignores nonmagical {@variantrule Difficult Terrain|XPHB}, and the first time it takes damage, that damage is reduced by the number rolled.",
+        "{@b {@i Fey Blessing.}} As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die, roll it, and choose a creature within 30 feet of your Faerie. The target can immediately repeat a {@variantrule Saving Throw|XPHB|saving throw} against one effect causing it to have the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} condition, adding the number rolled to the save. On a success, that effect ends on the target.",
+        "{@b {@i Fey Illumination.}} When you cast a Wizard spell that restores {@variantrule Hit Points|XPHB} to one or more creatures, you can expend one Aetherflow Die and roll it, adding the number rolled to the {@variantrule Hit Points|XPHB} restored by the spell.",
+        "{@b {@i Lustrate.}} When a creature you can see within 30 feet of yourself takes damage, you can take a {@variantrule Reaction|XPHB} to expend one Aetherflow Die and roll it. Immediately after the damage is resolved, if the creature wasn’t killed by it, the creature regains {@variantrule Hit Points|XPHB} equal to the number rolled plus your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier}.",
+        "{@b {@i Manifestation.}} When you cast a Wizard spell with a range of Touch that restores {@variantrule Hit Points|XPHB}, you can expend one Aetherflow Die and roll it. For this casting, the spell’s range becomes 30 feet, and one creature that regains {@variantrule Hit Points|XPHB} from the spell regains additional {@variantrule Hit Points|XPHB} equal to the number rolled.",
+        "{@b {@i Recitation.}} When you roll {@variantrule Initiative|XPHB}, you can expend one Aetherflow Die and roll it. Distribute a number of bonus points equal to the number rolled among willing creatures of your choice within 30 feet of yourself (which can include you), with no creature receiving more than half the number rolled (round up). Each chosen creature adds its allocated bonus to its {@variantrule Initiative|XPHB} roll.",
+        "{@b {@i Ruin.}} When you cast a level 1+ Wizard spell that requires an {@variantrule Attack Roll|XPHB|attack roll}, you can expend one Aetherflow Die. The spell’s {@variantrule Attack Roll|XPHB|attack rolls} ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}. If the spell hits a creature benefiting from {@variantrule Cover|XPHB|cover}, roll the Aetherflow Die and add the number rolled to one damage roll against that creature.",
+        "{@b {@i Sacred Soil.}} As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die and roll it to create a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} of protective aether centered on a point you can see within 60 feet of yourself. The {@variantrule Sphere [Area of Effect]|XPHB|Sphere} lasts until the start of your next turn. The first time each ally takes damage while inside the {@variantrule Sphere [Area of Effect]|XPHB|Sphere}, that damage is reduced by the number rolled.",
+        "{@b {@i Seraphic Veil.}} When a creature you can see within 30 feet of your Faerie takes damage, you can take a {@variantrule Reaction|XPHB} to expend one Aetherflow Die and roll it. The creature has {@variantrule Resistance|XPHB} to the triggering damage, and your Faerie can then move up to a number of feet equal to 5 times the number rolled without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}.",
+        "{@b {@i Seraphism.}} When you cast a level 1+ Wizard spell that restores {@variantrule Hit Points|XPHB} to a creature, you can expend one Aetherflow Die and roll it. Choose one creature affected by the spell; it regains additional {@variantrule Hit Points|XPHB} equal to the number rolled, and you can end the {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, or {@condition Poisoned|XPHB} condition on it.",
+        "{@b {@i Whispering Dawn.}} As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die and roll it to cause your Faerie to radiate restorative aether in a 15-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} until the start of your next turn. Whenever a creature of your choice starts its turn in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} or enters it for the first time on a turn, it regains {@variantrule Hit Points|XPHB} equal to the number rolled. A creature can regain {@variantrule Hit Points|XPHB} from this tactic only once per turn."
+      ],
+      "header": 1,
+      "foundryImg": "https://i.postimg.cc/3x3gvN8m/deployment-tactics.png"
+    },
+    {
+      "name": "Adloquium",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 6,
+      "entries": [
+        "Whenever you cast a Wizard spell that restores {@variantrule Hit Points|XPHB} to one or more creatures, you can choose any number of those creatures to gain {@variantrule Temporary Hit Points|XPHB} instead of regaining {@variantrule Hit Points|XPHB}.",
+        "Each chosen creature gains {@variantrule Temporary Hit Points|XPHB} equal to the {@variantrule Hit Points|XPHB} the spell would have restored to it, regardless of its current {@variantrule Hit Points|XPHB} or Hit Point maximum. These {@variantrule Temporary Hit Points|XPHB} last for 1 minute.",
+        {
+          "type": "options",
+          "count": 2,
+          "entries": [
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Aetherpact|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Art of War|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Baneful Impaction|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Biolysis|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Broil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Chain Stratagem|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Concitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Consolation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Energy Drain|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Expedient|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Blessing|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Illumination|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Lustrate|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Manifestation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Recitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Ruin|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Sacred Soil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphic Veil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphism|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Whispering Dawn|Scholar2026"
+            }
+          ]
+        }
+      ],
+      "header": 2,
+      "foundryImg": "https://i.postimg.cc/QMw90d3z/adloquium.png"
+    },
+    {
+      "name": "Emergency Tactics",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 10,
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can choose one creature you can see within 30 feet of yourself that has {@variantrule Temporary Hit Points|XPHB} from your Adloquium feature. The creature loses those {@variantrule Temporary Hit Points|XPHB} and regains a number of {@variantrule Hit Points|XPHB} equal to the amount lost.",
+        "You can use this feature a number of times equal to your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier} (minimum of once). You regain all expended uses when you finish a {@variantrule Long Rest|XPHB}.",
+        {
+          "type": "options",
+          "count": 2,
+          "entries": [
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Aetherpact|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Art of War|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Baneful Impaction|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Biolysis|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Broil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Chain Stratagem|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Concitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Consolation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Energy Drain|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Expedient|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Blessing|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Illumination|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Lustrate|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Manifestation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Recitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Ruin|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Sacred Soil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphic Veil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphism|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Whispering Dawn|Scholar2026"
+            }
+          ]
+        }
+      ],
+      "header": 2,
+      "foundryImg": "https://i.postimg.cc/G2v2KPzt/emergency-tactics.png"
+    },
+    {
+      "name": "Improved Deployment Tactics",
+      "source": "Scholar2026",
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "subclassShortName": "Scholar",
+      "subclassSource": "Scholar2026",
+      "level": 14,
+      "entries": [
+        "Your Aetherflow Die becomes a d8.",
+        {
+          "type": "options",
+          "count": 2,
+          "entries": [
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Aetherpact|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Art of War|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Baneful Impaction|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Biolysis|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Broil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Chain Stratagem|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Concitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Consolation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Energy Drain|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Expedient|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Blessing|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Fey Illumination|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Lustrate|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Manifestation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Recitation|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Ruin|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Sacred Soil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphic Veil|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Seraphism|Scholar2026"
+            },
+            {
+              "type": "refOptionalfeature",
+              "optionalfeature": "Whispering Dawn|Scholar2026"
+            }
+          ]
+        }
+      ],
+      "header": 2,
+      "foundryImg": "https://i.postimg.cc/3x3gvN8m/deployment-tactics.png"
+    }
+  ],
+  "optionalfeature": [
+    {
+      "name": "Aetherpact",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die to magically swap your Faerie’s place with a willing creature you can see within 30 feet of it. Both creatures must be able to fit in their new spaces, and neither can be {@condition Incapacitated|XPHB}. Roll the Aetherflow Die. The creature that swapped places with your Faerie gains a bonus to {@variantrule Armor Class|XPHB|AC} equal to the number rolled until the start of your next turn."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/YqWX3vBD/aetherpact.png"
+    },
+    {
+      "name": "Art of War",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a level 1+ Wizard spell that forces two or more creatures to make a {@variantrule Saving Throw|XPHB|saving throw} against its damaging effects, you can expend one Aetherflow Die and roll it. Choose a number of those creatures up to the number rolled; each chosen creature automatically succeeds on its {@variantrule Saving Throw|XPHB|saving throw} against the spell."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/mg401Y1c/art-of-war.png"
+    },
+    {
+      "name": "Baneful Impaction",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. Choose a number of creatures up to the number rolled within 10 feet of the damaged creature (which can include that creature). Each chosen creature must succeed on a Dexterity {@variantrule Saving Throw|XPHB|saving throw} or have its {@variantrule Speed|XPHB} halved until the start of your next turn."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/J0J2G015/baneful-impaction.png"
+    },
+    {
+      "name": "Biolysis",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. At the start of the target’s next turn, it takes {@variantrule Damage Types|XPHB|Poison damage} equal to the number rolled, and its {@variantrule Speed|XPHB} is reduced by 20 feet until the start of your next turn."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/d01NG4sC/biolysis.png"
+    },
+    {
+      "name": "Broil",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you hit a creature with a Wizard spell attack, you can expend one Aetherflow Die and roll it, adding the number rolled to one damage roll against the target. For this attack, the spell ignores the target’s {@variantrule Resistance|XPHB} to that damage type."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/bYbC0Ghs/broil.png"
+    },
+    {
+      "name": "Chain Stratagem",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you deal damage to a creature with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. The next {@variantrule Attack Roll|XPHB|attack roll} made by a creature other than you against the target before the start of your next turn has a bonus equal to the number rolled."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/MGN5Vw33/chain-stratagem.png"
+    },
+    {
+      "name": "Concitation",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a level 1+ Wizard spell that restores {@variantrule Hit Points|XPHB} to two or more creatures, you can expend one Aetherflow Die and roll it. Choose a number of those creatures up to the number rolled; each chosen creature gains a +2 bonus to {@variantrule Armor Class|XPHB|AC} until the start of your next turn."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/Cx6spY0w/concitation.png"
+    },
+    {
+      "name": "Consolation",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a Wizard spell that restores {@variantrule Hit Points|XPHB} to a creature, you can expend one Aetherflow Die and roll it. Choose one creature that regains {@variantrule Hit Points|XPHB} from the spell; it also gains {@variantrule Temporary Hit Points|XPHB} equal to the number rolled, which last for 1 minute."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/RhRwsxGn/consolation.png"
+    },
+    {
+      "name": "Energy Drain",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you deal damage to a creature that isn’t a {@variantrule Creature Type|XPHB|Construct} or an {@variantrule Creature Type|XPHB|Undead} with a level 1+ Wizard spell, you can expend one Aetherflow Die and roll it. You regain {@variantrule Hit Points|XPHB} equal to the number rolled plus your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier}."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/pdFzNFk0/energy-drain.png"
+    },
+    {
+      "name": "Expedient",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die, roll it, and choose a number of willing creatures up to your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier} (minimum of one) within 30 feet of yourself. Until the start of your next turn, each chosen creature’s {@variantrule Speed|XPHB} increases by 10 feet, it ignores nonmagical {@variantrule Difficult Terrain|XPHB}, and the first time it takes damage, that damage is reduced by the number rolled."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/nzKmrfyk/expedient.png"
+    },
+    {
+      "name": "Fey Blessing",
+      "source": "Scholar2026",
+      "page": 3,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die, roll it, and choose a creature within 30 feet of your Faerie. The target can immediately repeat a {@variantrule Saving Throw|XPHB|saving throw} against one effect causing it to have the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} condition, adding the number rolled to the save. On a success, that effect ends on the target."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/xjRHSYGW/fey-blessing.png"
+    },
+    {
+      "name": "Fey Illumination",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a Wizard spell that restores {@variantrule Hit Points|XPHB} to one or more creatures, you can expend one Aetherflow Die and roll it, adding the number rolled to the {@variantrule Hit Points|XPHB} restored by the spell."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/fTy3ndRS/fey-illumination.png"
+    },
+    {
+      "name": "Lustrate",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When a creature you can see within 30 feet of yourself takes damage, you can take a {@variantrule Reaction|XPHB} to expend one Aetherflow Die and roll it. Immediately after the damage is resolved, if the creature wasn’t killed by it, the creature regains {@variantrule Hit Points|XPHB} equal to the number rolled plus your {@variantrule Ability Score and Modifier|XPHB|Intelligence modifier}."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/50ptD9cZ/lustrate.png"
+    },
+    {
+      "name": "Manifestation",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a Wizard spell with a range of Touch that restores {@variantrule Hit Points|XPHB}, you can expend one Aetherflow Die and roll it. For this casting, the spell’s range becomes 30 feet, and one creature that regains {@variantrule Hit Points|XPHB} from the spell regains additional {@variantrule Hit Points|XPHB} equal to the number rolled."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/yYDNrzLR/manifestation.png"
+    },
+    {
+      "name": "Recitation",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you roll {@variantrule Initiative|XPHB}, you can expend one Aetherflow Die and roll it. Distribute a number of bonus points equal to the number rolled among willing creatures of your choice within 30 feet of yourself (which can include you), with no creature receiving more than half the number rolled (round up). Each chosen creature adds its allocated bonus to its {@variantrule Initiative|XPHB} roll."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/TwkRCkmc/recitation.png"
+    },
+    {
+      "name": "Ruin",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a level 1+ Wizard spell that requires an {@variantrule Attack Roll|XPHB|attack roll}, you can expend one Aetherflow Die. The spell’s {@variantrule Attack Roll|XPHB|attack rolls} ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}. If the spell hits a creature benefiting from {@variantrule Cover|XPHB|cover}, roll the Aetherflow Die and add the number rolled to one damage roll against that creature."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/MpyqhZV4/ruin.png"
+    },
+    {
+      "name": "Sacred Soil",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die and roll it to create a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} of protective aether centered on a point you can see within 60 feet of yourself. The {@variantrule Sphere [Area of Effect]|XPHB|Sphere} lasts until the start of your next turn. The first time each ally takes damage while inside the {@variantrule Sphere [Area of Effect]|XPHB|Sphere}, that damage is reduced by the number rolled."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/cH5SQvGJ/sacred-soil.png"
+    },
+    {
+      "name": "Seraphic Veil",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When a creature you can see within 30 feet of your Faerie takes damage, you can take a {@variantrule Reaction|XPHB} to expend one Aetherflow Die and roll it. The creature has {@variantrule Resistance|XPHB} to the triggering damage, and your Faerie can then move up to a number of feet equal to 5 times the number rolled without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/zG11Sm6G/seraphic-veil.png"
+    },
+    {
+      "name": "Seraphism",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "When you cast a level 1+ Wizard spell that restores {@variantrule Hit Points|XPHB} to a creature, you can expend one Aetherflow Die and roll it. Choose one creature affected by the spell; it regains additional {@variantrule Hit Points|XPHB} equal to the number rolled, and you can end the {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, or {@condition Poisoned|XPHB} condition on it."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/8CZQS75f/seraphism.png"
+    },
+    {
+      "name": "Whispering Dawn",
+      "source": "Scholar2026",
+      "page": 4,
+      "featureType": [
+        "SCH:T"
+      ],
+      "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, you can expend one Aetherflow Die and roll it to cause your Faerie to radiate restorative aether in a 15-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} until the start of your next turn. Whenever a creature of your choice starts its turn in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} or enters it for the first time on a turn, it regains {@variantrule Hit Points|XPHB} equal to the number rolled. A creature can regain {@variantrule Hit Points|XPHB} from this tactic only once per turn."
+      ],
+      "edition": "one",
+      "foundryImg": "https://i.postimg.cc/SxqxQzyc/whispering-dawn.png"
+    }
+  ],
+  "monster": [
+    {
+      "name": "Faerie",
+      "source": "Scholar2026",
+      "page": 4,
+      "size": [
+        "T"
+      ],
+      "type": "fey",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        13
+      ],
+      "hp": {
+        "average": 2,
+        "formula": "1d4"
+      },
+      "speed": {
+        "walk": 15,
+        "fly": 60
+      },
+      "str": 2,
+      "dex": 16,
+      "con": 10,
+      "int": 10,
+      "wis": 14,
+      "cha": 13,
+      "skill": {
+        "perception": "+2",
+        "stealth": "+3"
+      },
+      "passive": 12,
+      "languages": [
+        "Understands all the languages known to their summoner but can’t speak them"
+      ],
+      "cr": "0",
+      "trait": [
+        {
+          "name": "Flyby",
+          "entries": [
+            "The faerie doesn’t provoke an {@action Opportunity Attack|XPHB} when it flies out of an enemy’s reach."
+          ]
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The faerie casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 12):"
+          ],
+          "will": [
+            "{@spell dancing lights|XPHB}",
+            "{@spell invisibility|XPHB} (self only)"
+          ],
+          "daily": {
+            "1": [
+              "{@spell blink|XPHB}"
+            ]
+          },
+          "ability": "wis",
+          "displayAs": "action"
+        }
+      ],
+      "fluff": {
+        "entries": [
+          "Faeries are loyal aetheric companions bound to the ancient arcane traditions of Nym. They dart above the chaos of battle, mending allies’ wounds and reinforcing their defenses with restorative magic."
+        ]
+      }
+    }
+  ]
+}
